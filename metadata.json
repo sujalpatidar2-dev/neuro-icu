@@ -1,0 +1,7 @@
+{
+  "name": "Neuro ICU Physio Portal",
+  "description": "Professional assessment tool for Neuro ICU Physiotherapy with comprehensive clinical tracking and data export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
